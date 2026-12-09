@@ -18,6 +18,7 @@ Software developer focused on C#, ASP.NET,API.NET, and SQL Server.
 ## Projects
 - [Webhook](https://github.com/mary-Zamani/Webhook)
 - [talaghesti](https://github.com/mary-Zamani/talaghesti)
-
+ ## Experience
+  - Developed and maintained business applications using C#, ASP.NET Web Forms, and SQL Server.
 ## Contact
 - LinkedIn: (https://www.linkedin.com/in/maryamzamanii?utm_source=share_via&utm_content=profile&utm_medium=member_android)
